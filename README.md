@@ -8,3 +8,5 @@ A simple Git project created to demonstrate core version control concepts.
 - Merge conflict resolution
 - Remote collaboration using GitHub
 
+## Collaboration
+This project demonstrates collaborative Git workflows.
