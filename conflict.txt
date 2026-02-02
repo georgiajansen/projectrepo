@@ -1,1 +1,2 @@
-This line is from MAIN branch version 2.
+This line was resolved after merging MAIN and FEATURE branches.
+
